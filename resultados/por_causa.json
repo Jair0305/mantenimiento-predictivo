@@ -1,0 +1,26 @@
+{
+  "por_herramienta": {
+    "fallas": 10,
+    "avisadas": 2
+  },
+  "por_calor": {
+    "fallas": 21,
+    "avisadas": 21
+  },
+  "por_potencia": {
+    "fallas": 17,
+    "avisadas": 17
+  },
+  "por_esfuerzo": {
+    "fallas": 28,
+    "avisadas": 28
+  },
+  "por_azar": {
+    "fallas": 0,
+    "avisadas": 0
+  },
+  "sin_causa_registrada": {
+    "fallas": 2,
+    "avisadas": 0
+  }
+}

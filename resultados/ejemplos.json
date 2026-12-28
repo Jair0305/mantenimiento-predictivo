@@ -1,0 +1,57 @@
+[
+  {
+    "nombre": "Normal",
+    "lectura": 4,
+    "fallo": false,
+    "tipo": "L",
+    "temp_aire_c": 25.05,
+    "temp_proceso_c": 35.45,
+    "rpm": 1433,
+    "torque": 39.5,
+    "desgaste": 7
+  },
+  {
+    "nombre": "Calor",
+    "lectura": 4088,
+    "fallo": true,
+    "tipo": "L",
+    "temp_aire_c": 28.75,
+    "temp_proceso_c": 37.25,
+    "rpm": 1376,
+    "torque": 54.9,
+    "desgaste": 126
+  },
+  {
+    "nombre": "Carga anormal",
+    "lectura": 381,
+    "fallo": true,
+    "tipo": "L",
+    "temp_aire_c": 24.35,
+    "temp_proceso_c": 35.15,
+    "rpm": 2564,
+    "torque": 12.8,
+    "desgaste": 127
+  },
+  {
+    "nombre": "Herramienta gastada",
+    "lectura": 161,
+    "fallo": true,
+    "tipo": "L",
+    "temp_aire_c": 25.25,
+    "temp_proceso_c": 35.05,
+    "rpm": 1282,
+    "torque": 60.7,
+    "desgaste": 216
+  },
+  {
+    "nombre": "Falla que no vio",
+    "lectura": 2245,
+    "fallo": true,
+    "tipo": "M",
+    "temp_aire_c": 26.15,
+    "temp_proceso_c": 35.25,
+    "rpm": 1542,
+    "torque": 37.5,
+    "desgaste": 203
+  }
+]

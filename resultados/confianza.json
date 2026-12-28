@@ -1,0 +1,32 @@
+[
+  {
+    "lecturas": 6682,
+    "riesgo_que_dijo": 0.002,
+    "parte_que_fallo": 0.001
+  },
+  {
+    "lecturas": 1046,
+    "riesgo_que_dijo": 0.025,
+    "parte_que_fallo": 0.029
+  },
+  {
+    "lecturas": 27,
+    "riesgo_que_dijo": 0.257,
+    "parte_que_fallo": 0.296
+  },
+  {
+    "lecturas": 27,
+    "riesgo_que_dijo": 0.456,
+    "parte_que_fallo": 0.296
+  },
+  {
+    "lecturas": 23,
+    "riesgo_que_dijo": 0.849,
+    "parte_que_fallo": 1.0
+  },
+  {
+    "lecturas": 195,
+    "riesgo_que_dijo": 0.996,
+    "parte_que_fallo": 0.985
+  }
+]

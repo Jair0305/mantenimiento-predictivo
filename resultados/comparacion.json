@@ -1,0 +1,106 @@
+{
+  "validacion_cruzada": {
+    "Regresión logística, solo sensores": {
+      "lecturas": 8000,
+      "fallas": 271,
+      "avisadas": 168,
+      "sin_avisar": 103,
+      "avisos_de_mas": 460,
+      "costo": 1658,
+      "exactitud": 0.9296,
+      "area_precision_exhaustividad": 0.446
+    },
+    "Bosque, solo sensores": {
+      "lecturas": 8000,
+      "fallas": 271,
+      "avisadas": 237,
+      "sin_avisar": 34,
+      "avisos_de_mas": 370,
+      "costo": 947,
+      "exactitud": 0.9495,
+      "area_precision_exhaustividad": 0.783
+    },
+    "Bosque, con medidas físicas": {
+      "lecturas": 8000,
+      "fallas": 271,
+      "avisadas": 238,
+      "sin_avisar": 33,
+      "avisos_de_mas": 181,
+      "costo": 749,
+      "exactitud": 0.9732,
+      "area_precision_exhaustividad": 0.897
+    },
+    "Bosque corregido, con medidas físicas": {
+      "lecturas": 8000,
+      "fallas": 271,
+      "avisadas": 231,
+      "sin_avisar": 40,
+      "avisos_de_mas": 41,
+      "costo": 672,
+      "exactitud": 0.9899,
+      "area_precision_exhaustividad": 0.89
+    }
+  },
+  "prueba": {
+    "Nunca avisar": {
+      "lecturas": 2000,
+      "fallas": 68,
+      "avisadas": 0,
+      "sin_avisar": 68,
+      "avisos_de_mas": 0,
+      "costo": 680,
+      "exactitud": 0.966,
+      "area_precision_exhaustividad": 0.034
+    },
+    "Regresión logística, solo sensores": {
+      "lecturas": 2000,
+      "fallas": 68,
+      "avisadas": 47,
+      "sin_avisar": 21,
+      "avisos_de_mas": 111,
+      "costo": 368,
+      "exactitud": 0.934,
+      "area_precision_exhaustividad": 0.5
+    },
+    "Bosque, solo sensores": {
+      "lecturas": 2000,
+      "fallas": 68,
+      "avisadas": 57,
+      "sin_avisar": 11,
+      "avisos_de_mas": 86,
+      "costo": 253,
+      "exactitud": 0.9515,
+      "area_precision_exhaustividad": 0.754
+    },
+    "Bosque, con medidas físicas": {
+      "lecturas": 2000,
+      "fallas": 68,
+      "avisadas": 60,
+      "sin_avisar": 8,
+      "avisos_de_mas": 39,
+      "costo": 179,
+      "exactitud": 0.9765,
+      "area_precision_exhaustividad": 0.901
+    },
+    "Bosque corregido, con medidas físicas": {
+      "lecturas": 2000,
+      "fallas": 68,
+      "avisadas": 58,
+      "sin_avisar": 10,
+      "avisos_de_mas": 8,
+      "costo": 166,
+      "exactitud": 0.991,
+      "area_precision_exhaustividad": 0.888
+    },
+    "Reglas con las que se hicieron los datos": {
+      "lecturas": 2000,
+      "fallas": 68,
+      "avisadas": 57,
+      "sin_avisar": 11,
+      "avisos_de_mas": 0,
+      "costo": 167,
+      "exactitud": 0.9945,
+      "area_precision_exhaustividad": 0.844
+    }
+  }
+}

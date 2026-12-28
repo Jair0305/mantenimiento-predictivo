@@ -1,0 +1,117 @@
+{
+  "primer_aviso": 3242,
+  "tramos": [
+    {
+      "desde": 3001,
+      "hasta": 4000,
+      "fallas": 27,
+      "por_calor": 7,
+      "viejo": {
+        "avisadas": 16,
+        "avisos_de_mas": 4
+      },
+      "reentrenado": {
+        "avisadas": 16,
+        "avisos_de_mas": 4
+      },
+      "fuera_viejo": 0.769,
+      "fuera_reentrenado": 0.769
+    },
+    {
+      "desde": 4001,
+      "hasta": 5000,
+      "fallas": 134,
+      "por_calor": 108,
+      "viejo": {
+        "avisadas": 27,
+        "avisos_de_mas": 9
+      },
+      "reentrenado": {
+        "avisadas": 127,
+        "avisos_de_mas": 51
+      },
+      "fuera_viejo": 1.0,
+      "fuera_reentrenado": 0.778
+    },
+    {
+      "desde": 5001,
+      "hasta": 6000,
+      "fallas": 20,
+      "por_calor": 0,
+      "viejo": {
+        "avisadas": 15,
+        "avisos_de_mas": 4
+      },
+      "reentrenado": {
+        "avisadas": 13,
+        "avisos_de_mas": 0
+      },
+      "fuera_viejo": 0.966,
+      "fuera_reentrenado": 0.126
+    },
+    {
+      "desde": 6001,
+      "hasta": 7000,
+      "fallas": 23,
+      "por_calor": 0,
+      "viejo": {
+        "avisadas": 17,
+        "avisos_de_mas": 5
+      },
+      "reentrenado": {
+        "avisadas": 16,
+        "avisos_de_mas": 0
+      },
+      "fuera_viejo": 0.787,
+      "fuera_reentrenado": 0.001
+    },
+    {
+      "desde": 7001,
+      "hasta": 8000,
+      "fallas": 22,
+      "por_calor": 0,
+      "viejo": {
+        "avisadas": 18,
+        "avisos_de_mas": 1
+      },
+      "reentrenado": {
+        "avisadas": 14,
+        "avisos_de_mas": 0
+      },
+      "fuera_viejo": 0.732,
+      "fuera_reentrenado": 0.001
+    },
+    {
+      "desde": 8001,
+      "hasta": 9000,
+      "fallas": 17,
+      "por_calor": 0,
+      "viejo": {
+        "avisadas": 11,
+        "avisos_de_mas": 5
+      },
+      "reentrenado": {
+        "avisadas": 10,
+        "avisos_de_mas": 0
+      },
+      "fuera_viejo": 0.277,
+      "fuera_reentrenado": 0.001
+    },
+    {
+      "desde": 9001,
+      "hasta": 10000,
+      "fallas": 22,
+      "por_calor": 0,
+      "viejo": {
+        "avisadas": 17,
+        "avisos_de_mas": 6
+      },
+      "reentrenado": {
+        "avisadas": 17,
+        "avisos_de_mas": 0
+      },
+      "fuera_viejo": 0.062,
+      "fuera_reentrenado": 0.001
+    }
+  ]
+}

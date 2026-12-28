@@ -1,0 +1,38 @@
+name: Pruebas
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  codigo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - run: pip install -e ".[entrenar,pruebas]"
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: pytest
+
+  imagen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t mantenimiento .
+      - name: La API contesta dentro del contenedor
+        run: |
+          docker run -d --name prueba -p 8765:8765 mantenimiento
+          for i in $(seq 30); do
+            curl -fs localhost:8765/salud && exit 0
+            sleep 1
+          done
+          docker logs prueba
+          exit 1

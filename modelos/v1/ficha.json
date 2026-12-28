@@ -1,0 +1,80 @@
+{
+  "version": "v1",
+  "fecha": "2026-12-28",
+  "datos": {
+    "archivo": "ai4i2020.csv",
+    "huella": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+    "lecturas": 10000,
+    "fallas": 339,
+    "etiquetas_que_no_cuadran": 27,
+    "revisadas_para_entrenar": 0,
+    "revisadas_para_probar": 0
+  },
+  "modelo": "Bosque corregido, con medidas físicas",
+  "entradas": [
+    "temp_aire",
+    "temp_proceso",
+    "rpm",
+    "torque",
+    "desgaste",
+    "calidad",
+    "dif_temp",
+    "potencia",
+    "esfuerzo"
+  ],
+  "semilla": 7,
+  "costo_falla": 10,
+  "umbral": 0.1,
+  "normales": {
+    "temp_aire": 300.1,
+    "temp_proceso": 310.1,
+    "rpm": 1502.0,
+    "torque": 40.1,
+    "desgaste": 108.0
+  },
+  "rangos": {
+    "temp_aire": [
+      295.3,
+      304.5
+    ],
+    "temp_proceso": [
+      305.7,
+      313.8
+    ],
+    "rpm": [
+      1168.0,
+      2886.0
+    ],
+    "torque": [
+      3.8,
+      76.6
+    ],
+    "desgaste": [
+      0.0,
+      253.0
+    ],
+    "dif_temp": [
+      7.6,
+      12.1
+    ],
+    "potencia": [
+      1148.4406104462846,
+      10469.923004765633
+    ],
+    "esfuerzo": [
+      0.0,
+      16497.0
+    ]
+  },
+  "prueba": {
+    "lecturas": 2000,
+    "fallas": 68,
+    "avisadas": 58,
+    "sin_avisar": 10,
+    "avisos_de_mas": 8,
+    "costo": 166,
+    "exactitud": 0.991,
+    "area_precision_exhaustividad": 0.888
+  },
+  "huella": "114493325d09162ddd853bdda5cfcc5628c8a2d4fc163fa16f0a0d8f5ba0a7d2"
+}

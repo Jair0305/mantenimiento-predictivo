@@ -1,0 +1,45 @@
+[project]
+name = "mantenimiento-predictivo"
+version = "1.0.0"
+description = "Dice qué máquinas conviene revisar, con lo que miden sus sensores. Usa datos públicos."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Jair Chávez Islas" }]
+dependencies = [
+  "fastapi==0.169.1",
+  "joblib==1.6.0",
+  "numpy==2.5.5",
+  "pandas==3.1.2",
+  "pydantic==2.14.4",
+  # El modelo guardado solo abre con la versión de scikit-learn que lo creó.
+  "scikit-learn==1.10.0",
+  "uvicorn==0.58.0",
+]
+
+[project.optional-dependencies]
+entrenar = ["matplotlib==3.11.2", "mlflow==3.19.0"]
+pruebas = ["httpx==0.29.0", "pytest==9.2.0", "ruff==0.17.8"]
+
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+mantenimiento = ["web/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["pruebas"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+src = ["src", "pruebas"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "C4", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]

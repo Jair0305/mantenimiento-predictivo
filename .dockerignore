@@ -1,0 +1,8 @@
+*
+!pyproject.toml
+!README.md
+!src
+!modelos
+!resultados/ejemplos.json
+**/__pycache__
+**/*.egg-info
